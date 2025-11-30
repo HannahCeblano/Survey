@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.description {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.section {
+    background-color: #6e8edb;
+    width: 60%;
+    margin: auto;
+    padding: 15px;
+    text-align: left;
+    border: 2px solid white;
+}
+
+label {
+    font-weight: bold;
+    color: black;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 98%;
+    padding: 7px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 2px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 80px;
+}
+
+.checkbox-group,
+.radio-group {
+    margin-left: 15px;
+    margin-top: 10px;
+    line-height: 1.8;
+}
+
+.submit-btn {
+    width: 60%;
+    margin: auto;
+    display: block;
+    padding: 10px;
+    background-color: #2b8a1f;
+    color: white;
+    font-size: 18px;
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background-color: #1f6d17;
+}
